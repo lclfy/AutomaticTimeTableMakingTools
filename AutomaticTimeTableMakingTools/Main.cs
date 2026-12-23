@@ -599,7 +599,10 @@ namespace AutomaticTimeTableMakingTools
                                     if (!trainCell.ToString().Trim().Contains("G") &&
                                     !trainCell.ToString().Trim().Contains("D") &&
                                     !trainCell.ToString().Trim().Contains("C") &&
-                                    !trainCell.ToString().Trim().Contains("J"))
+                                    !trainCell.ToString().Trim().Contains("J") &&
+                                    !trainCell.ToString().Trim().Contains("K") &&
+                                    !trainCell.ToString().Trim().Contains("T") &&
+                                    !trainCell.ToString().Trim().Contains("X"))
                                     {
                                         continue;
                                     }
@@ -937,7 +940,10 @@ namespace AutomaticTimeTableMakingTools
                                         if (tempRow.GetCell(t).ToString().Trim().Contains("G") ||
                                             tempRow.GetCell(t).ToString().Trim().Contains("D") ||
                                             tempRow.GetCell(t).ToString().Trim().Contains("C") ||
-                                            tempRow.GetCell(t).ToString().Trim().Contains("J"))
+                                            tempRow.GetCell(t).ToString().Trim().Contains("J") ||
+                                            tempRow.GetCell(t).ToString().Trim().Contains("K") ||
+                                            tempRow.GetCell(t).ToString().Trim().Contains("T") ||
+                                            tempRow.GetCell(t).ToString().Trim().Contains("X"))
                                         {
                                             //车次模型
                                             Train tempTrain = new Train();

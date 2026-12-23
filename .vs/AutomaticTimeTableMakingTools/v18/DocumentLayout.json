@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub\\AutomaticTimeTableMakingTools\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AutomaticTimeTableMakingTools||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35230371-047A-4D62-BF42-7CBF194DDE7D}|AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools.csproj|D:\\GitHub\\AutomaticTimeTableMakingTools\\automatictimetablemakingtools\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35230371-047A-4D62-BF42-7CBF194DDE7D}|AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools.csproj|solutionrelative:automatictimetablemakingtools\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35230371-047A-4D62-BF42-7CBF194DDE7D}|AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools.csproj|D:\\GitHub\\AutomaticTimeTableMakingTools\\automatictimetablemakingtools\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35230371-047A-4D62-BF42-7CBF194DDE7D}|AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools.csproj|solutionrelative:automatictimetablemakingtools\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35230371-047A-4D62-BF42-7CBF194DDE7D}|AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools.csproj|d:\\github\\automatictimetablemakingtools\\automatictimetablemakingtools\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutomaticTimeTableMakingTools",
+              "DocumentMoniker": "D:\\GitHub\\AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools.csproj",
+              "RelativeDocumentMoniker": "AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools.csproj",
+              "ToolTip": "D:\\GitHub\\AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools.csproj",
+              "RelativeToolTip": "AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-23T02:22:50.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\GitHub\\AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools\\Main.cs",
+              "RelativeDocumentMoniker": "AutomaticTimeTableMakingTools\\Main.cs",
+              "ToolTip": "D:\\GitHub\\AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools\\Main.cs",
+              "RelativeToolTip": "AutomaticTimeTableMakingTools\\Main.cs",
+              "ViewState": "AgIAAJ0DAAAAAAAAAAAwwMkDAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-12-23T02:20:50.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Main.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\GitHub\\AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools\\Main.cs",
+              "RelativeDocumentMoniker": "AutomaticTimeTableMakingTools\\Main.cs",
+              "ToolTip": "D:\\GitHub\\AutomaticTimeTableMakingTools\\AutomaticTimeTableMakingTools\\Main.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "AutomaticTimeTableMakingTools\\Main.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-12-23T02:20:51.529Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

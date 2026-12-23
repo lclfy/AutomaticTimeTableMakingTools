@@ -36,12 +36,10 @@ D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\bin\Debug\
 D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\bin\Debug\NPOI.OpenXml4Net.dll
 D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\bin\Debug\NPOI.OpenXmlFormats.dll
 D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\bin\Debug\NPOI.xml
-D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.csprojAssemblyReference.cache
 D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.Main.resources
 D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.Properties.Resources.resources
 D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.csproj.GenerateResource.cache
 D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.csproj.CoreCompileInputs.cache
-D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.csproj.CopyComplete
 D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.exe
 D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.pdb
 D:\GitHub\AutomaticTimeTableMakingTools - 车间版\AutomaticTimeTableMakingTools\bin\Debug\AutomaticTimeTableMakingTools.exe
@@ -114,3 +112,9 @@ E:\ZRC\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\Aut
 E:\ZRC\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.csproj.CopyComplete
 E:\ZRC\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.exe
 E:\ZRC\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.pdb
+D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\bin\Debug\AutomaticTimeTableMakingTools.exe.config
+D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\bin\Debug\CSkin.dll
+D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\bin\Debug\System.dll
+D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\bin\Debug\CSkin.xml
+D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\AutomaticTimeTableMakingTools.csproj.AssemblyReference.cache
+D:\GitHub\AutomaticTimeTableMakingTools\AutomaticTimeTableMakingTools\obj\Debug\Automati.295AE76B.Up2Date
